@@ -87,10 +87,14 @@ def main() -> int:
     all_ok = True
     for path in sorted(paths):
         ok, missing = validate(path)
+        try:
+            display = path.relative_to(root)
+        except ValueError:
+            display = path
         if ok:
-            print(f"OK {path.relative_to(root)}")
+            print(f"OK {display}")
         else:
-            print(f"MISSING {path.relative_to(root)}: {', '.join(missing)}", file=sys.stderr)
+            print(f"MISSING {display}: {', '.join(missing)}", file=sys.stderr)
             all_ok = False
     return 0 if all_ok else 1
 

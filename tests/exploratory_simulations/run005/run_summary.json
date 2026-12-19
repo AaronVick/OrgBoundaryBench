@@ -30,6 +30,6 @@
     "skel_4step_best_rate": 0.078,
     "skel_best_rate": 0.18
   },
-  "output_dir": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/docs/exploratory_simulations/run005",
+  "output_dir": "docs/exploratory_simulations/run005",
   "total_elapsed_sec": 161.6
 }

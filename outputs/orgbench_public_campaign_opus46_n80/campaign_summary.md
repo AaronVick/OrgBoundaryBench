@@ -1,7 +1,7 @@
 # OrgBench Public Campaign Summary
 Generated: 2026-03-08T14:54:13.772372+00:00
 
-Dataset: `/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz`
+Dataset: `data/processed/email_eu_core/kernel.npz`
 Backend: `anthropic`
 Node schedule: `[80]`
 

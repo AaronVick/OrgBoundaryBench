@@ -1,10 +1,10 @@
 {
-  "bundle_dir": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw",
+  "bundle_dir": "outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw",
   "decision_id": "20260308T143605Z_openclaw_gov",
   "evidence": {
-    "report_json": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/report.json",
-    "run_records_jsonl": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/run_records.jsonl",
-    "validation_report_json": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/validation_report.json"
+    "report_json": "outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/report.json",
+    "run_records_jsonl": "outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/run_records.jsonl",
+    "validation_report_json": "outputs/orgbench_public_campaign_scaffold/phase_01_n40/openclaw/validation_report.json"
   },
   "generated_at": "2026-03-08T14:36:05.953007+00:00",
   "hard_failures": [

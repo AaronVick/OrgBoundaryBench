@@ -92,5 +92,5 @@
     }
   ],
   "scope": "benchmark-in-progress",
-  "source_workspace": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n200/phase_01_n200"
+  "source_workspace": "outputs/orgbench_public_campaign_opus46_n200/phase_01_n200"
 }

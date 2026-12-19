@@ -1,7 +1,7 @@
 {
   "backend": "anthropic",
   "created_at": "2026-03-08T14:52:05.621895+00:00",
-  "dataset_npz": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz",
+  "dataset_npz": "data/processed/email_eu_core/kernel.npz",
   "node_schedule": [
     80
   ],
@@ -205,23 +205,23 @@
         "split": "test"
       },
       "governance": {
-        "actions": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_actions.jsonl",
-        "brief": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_brief.md",
-        "decision": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_decision.json",
+        "actions": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_actions.jsonl",
+        "brief": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_brief.md",
+        "decision": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/governance/governance_decision.json",
         "ok": true,
         "recommendation": "BLOCK_DEPLOYMENT",
         "returncode": 0
       },
       "max_nodes": 80,
       "openclaw_export": {
-        "bundle_dir": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw",
+        "bundle_dir": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw",
         "n_errors": 0,
         "ok": true,
-        "report": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/report.json",
+        "report": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/report.json",
         "returncode": 0,
-        "runs": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/run_records.jsonl",
-        "tasks": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/task_records.jsonl",
-        "validation": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/validation_report.json"
+        "runs": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/run_records.jsonl",
+        "tasks": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/task_records.jsonl",
+        "validation": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/openclaw/validation_report.json"
       },
       "phase": "phase_01_n80",
       "report": {
@@ -254,8 +254,8 @@
           "pass": false
         },
         "gate_pass": false,
-        "headline_csv": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_table.csv",
-        "headline_md": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_report.md",
+        "headline_csv": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_table.csv",
+        "headline_md": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_report.md",
         "rows": [
           {
             "arm": "simple_graph",
@@ -345,7 +345,7 @@
       "status": "completed",
       "storage_review": {
         "created_at": "2026-03-08T14:52:05.622236+00:00",
-        "dataset_npz": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz",
+        "dataset_npz": "data/processed/email_eu_core/kernel.npz",
         "dataset_size_mb": 1.227,
         "disk_free_gb": 55.142,
         "disk_total_gb": 1858.192,
@@ -355,7 +355,7 @@
         "estimated_tasks": 80,
         "max_nodes_requested": 80,
         "recommendation": "stage-by-stage execution; keep max_nodes <= 150 on laptop unless free disk > 5 GB",
-        "workspace": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80"
+        "workspace": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80"
       },
       "summary": {
         "best_baseline_metric": 0.3333333333333333,

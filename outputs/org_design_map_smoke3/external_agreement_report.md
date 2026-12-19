@@ -1,6 +1,6 @@
 # External Agreement Report
 
-- Dataset: `/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz`
+- Dataset: `data/processed/email_eu_core/kernel.npz`
 - n: `80`
 
 | Candidate | NMI | ARI | macro-F1 |

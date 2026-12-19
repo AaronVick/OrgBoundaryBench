@@ -75,6 +75,6 @@
       "pass": false
     }
   },
-  "headline_csv": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_table.csv",
-  "headline_md": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_report.md"
+  "headline_csv": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_table.csv",
+  "headline_md": "outputs/orgbench_public_campaign_opus46_n80/phase_01_n80/reports/headline_report.md"
 }

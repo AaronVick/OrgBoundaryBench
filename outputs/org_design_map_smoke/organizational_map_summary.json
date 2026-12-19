@@ -6,7 +6,7 @@
   },
   "claim_unlocked": false,
   "dataset": {
-    "dataset_npz": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz",
+    "dataset_npz": "data/processed/email_eu_core/kernel.npz",
     "n": 40,
     "n_labels": 20,
     "n_original": 400

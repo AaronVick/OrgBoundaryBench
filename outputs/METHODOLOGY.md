@@ -129,7 +129,7 @@ Each empirical PRD (17–22) defines tests that **can fail for the right reasons
 When local runs are infeasible (e.g. laptop memory/runtime limits), the same logical procedures (bootstrap null dominance, permutation external p-values) can be run **remotely** via Claude Opus 4.6 with a small payload and explicit math instructions. Alignment with scientific method:
 
 1. **Hypothesis:** Bootstrap and permutation procedures, when given to the model in structured form, yield results that agree with local deterministic runs within a stated tolerance.
-2. **Test design:** Payload (n, labels, q_star, rival_partitions, n_bootstrap, n_perm, seed) and procedural text (NMI, bootstrap resample, permutation p-value) per `docs/REMOTE_COMPUTE_PROTOCOL.md`; output schema (bootstrap CI, permutation p-values).
+2. **Test design:** Payload (n, labels, q_star, rival_partitions, n_bootstrap, n_perm, seed) and procedural text (NMI, bootstrap resample, permutation p-value) as implemented by the remote-compute scripts below; output schema (bootstrap CI, permutation p-values).
 3. **Execution:** `scripts/prepare_remote_compute_payload.py` → `scripts/run_remote_compute_claude.py` → `scripts/verify_remote_compute.py`; optional single entry: `scripts/run_remote_compute_e2e.py`.
 4. **Analysis:** Verification compares remote result to local run on same payload; report `bootstrap_verified`, `permutation_verified`, `overall_verified` (and optional diffs).
 5. **Reporting:** Each run writes `outputs/remote_compute_claude/<run_id>/`: payload, result, run_metadata, verification_report, run_report.md. Model ID and payload hash are documented for reproducibility. Limitations (context limits, precision, API variability) are stated in run_report and findings.

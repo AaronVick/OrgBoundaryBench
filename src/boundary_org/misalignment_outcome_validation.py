@@ -125,7 +125,9 @@ def run_misalignment_outcome_validation(
         corr_test = np.corrcoef(m_n[test_idx], override[test_idx])[0, 1] if len(test_idx) >= 2 else 0
         oos_ok = not (np.isnan(corr_train) or np.isnan(corr_test)) and (np.sign(corr_train) == np.sign(corr_test) or abs(corr_test) < 0.3)
 
-    pass_ = direction_ok and (m_n_beats_null or n_units < 6) and (m_n_adds_value or n_units < 6) and oos_ok
+    pass_ = bool(
+        direction_ok and (m_n_beats_null or n_units < 6) and (m_n_adds_value or n_units < 6) and oos_ok
+    )
     result = {
         "n_units": n_units,
         "corr_m_n_override_success": float(corr_override),
@@ -134,10 +136,10 @@ def run_misalignment_outcome_validation(
         "p_override": float(p_override),
         "p_recovery": float(p_recovery),
         "p_confusion": float(p_confusion),
-        "direction_ok": direction_ok,
-        "m_n_beats_null": m_n_beats_null,
-        "m_n_adds_value_vs_controls": m_n_adds_value,
-        "oos_consistent": oos_ok,
+        "direction_ok": bool(direction_ok),
+        "m_n_beats_null": bool(m_n_beats_null),
+        "m_n_adds_value_vs_controls": bool(m_n_adds_value),
+        "oos_consistent": bool(oos_ok),
         "mean_m_n": float(np.mean(m_n)),
     }
     return result, pass_

@@ -15,7 +15,7 @@ Null/rival: Perf = NMI to labels when provided else -J(q). Baselines: one-block,
 
 ## 3. Data provenance
 
-email-Eu-core (or equivalent): /Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz, n=50, n_original=400. Labels: present.
+email-Eu-core (or equivalent): data/processed/email_eu_core/kernel.npz, n=50, n_original=400. Labels: present.
 
 ## 4. Results
 

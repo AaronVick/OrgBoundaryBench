@@ -384,10 +384,42 @@ def test_run_aaron_vs_plain_suite_script(tmp_path: Path) -> None:
     assert "PRD XVII" in text and "Baseline" in text
 
 
-def test_validate_findings_sections_script() -> None:
-    """PRD XVI (extendedPRD.md): validate_findings_sections.py passes on a compliant findings doc."""
+def test_validate_findings_sections_script(tmp_path: Path) -> None:
+    """PRD XVI (extendedPRD.md): validate_findings_sections.py passes on a compliant findings doc.
+
+    Uses an in-test fixture: `docs/findings/` is intentionally gitignored and is not
+    available in a fresh public clone.
+    """
+    fixture = tmp_path / "compliant_findings.md"
+    fixture.write_text(
+        "\n".join(
+            [
+                "# Fixture findings",
+                "## Hypotheses tested",
+                "Claim under test.",
+                "## Design",
+                "Methods overview.",
+                "## Datasets",
+                "Public data used.",
+                "## Controls and baselines",
+                "Baseline arms.",
+                "## Nulls and outlier checks",
+                "Null and leverage checks.",
+                "## Results",
+                "Outcomes.",
+                "## Falsification status",
+                "Pass/fail gates.",
+                "## Limitations",
+                "Scope limits.",
+                "## Next empirical step",
+                "Follow-up.",
+                "",
+            ]
+        ),
+        encoding="utf-8",
+    )
     r = subprocess.run(
-        [sys.executable, str(ROOT / "scripts/validate_findings_sections.py"), str(ROOT / "docs/findings/20260310_usecases_findings.md")],
+        [sys.executable, str(ROOT / "scripts/validate_findings_sections.py"), str(fixture)],
         cwd=ROOT,
         capture_output=True,
         text=True,

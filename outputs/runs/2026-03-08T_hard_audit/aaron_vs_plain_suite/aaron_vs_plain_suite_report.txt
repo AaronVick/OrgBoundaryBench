@@ -17,7 +17,7 @@ Framework (q*), one-block, singleton, Louvain, random (null/rival); leverage = n
 
 ## 5. Outcomes
 
-Run dir: /Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/outputs/runs/2026-03-08T_hard_audit/aaron_vs_plain_suite/aaron_vs_plain_suite_run
+Run dir: outputs/runs/2026-03-08T_hard_audit/aaron_vs_plain_suite/aaron_vs_plain_suite_run
 Artifacts: boundary_benchmark_report.txt, null_rival_audit_report.txt, leverage_stability_report.txt.
 Public findings (in out_dir): findings_summary.md, benchmark_leaderboard.csv, null_audit_summary.md, outlier_audit_summary.md, model_registry.csv, failure_gallery.md, dataset_provenance.md.
 

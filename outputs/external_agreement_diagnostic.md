@@ -1,6 +1,6 @@
 # External Agreement Diagnostic
 
-- Dataset: `/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core/kernel.npz` (n=120)
+- Dataset: `data/processed/email_eu_core/kernel.npz` (n=120)
 - q_star NMI: `0.313592`
 - spectral NMI: `0.313592`
 - louvain NMI: `0.724738`

@@ -33,6 +33,6 @@
     "skel_5step_mean_dE": -0.005059075840058481,
     "skel_conv_mean_dE": -0.001600386098830753
   },
-  "output_dir": "/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/docs/exploratory_simulations/run007",
+  "output_dir": "docs/exploratory_simulations/run007",
   "total_elapsed_sec": 353.6
 }

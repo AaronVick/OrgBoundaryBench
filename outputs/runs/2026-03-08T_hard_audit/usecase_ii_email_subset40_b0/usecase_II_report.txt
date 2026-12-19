@@ -15,7 +15,7 @@ Falsification (useccases.md PRD II): any main result that collapses under mild r
 driven by a tiny set of actors/windows is rejected.
 
 ## 3. Public data used
-Public/processed: processed (n=40), path=/Users/aaronvick/Downloads/aboutmoxie/Reflective_Samples_Org/data/processed/email_eu_core_subset40. SNAP email-Eu-core or Enron SNAP if built via download_and_normalize.py.
+Public/processed: processed (n=40), path=data/processed/email_eu_core_subset40. SNAP email-Eu-core or Enron SNAP if built via download_and_normalize.py.
 
 ## 4. Baseline
 Rivals: one-block partition, singleton partition, Louvain. Nulls: random partition (matched k),
